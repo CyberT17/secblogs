@@ -878,5 +878,17 @@
 	{
 		"name": "LogTriage Research",
 		"rss": "https://logtriage.app/reports/rss.xml"
+	},
+	{
+		"name": "OpenSec",
+		"rss": "https://opensec.in/blog/feed.xml"
+	},
+	{
+		"name": "Skuntir",
+		"rss": "https://skuntir.com/rss.xml"
+	},
+	{
+		"name": "Quarkslab",
+		"rss": "https://blog.quarkslab.com/feeds/all.atom.xml"
 	}
 ]
